@@ -1,0 +1,10 @@
+{
+    "sequential_seconds": 1.6506,
+    "sequential_records": 617831,
+    "sequential_anomalies": 27924,
+    "spark_seconds": 25.6329,
+    "spark_records": 617831,
+    "spark_anomalies": 27924,
+    "multithread_seconds": 0.0203,
+    "multithread_records": 27924
+}

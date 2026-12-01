@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+venv/
+.venv/
+sp500_stocks.csv
+sp500_companies.csv
+cleaned_stocks.csv
+sequential_anomalies.csv
+.env
